@@ -1,6 +1,8 @@
 # ForeverBiS
 
-Addon pre WoW Forever: Phase 1 BiS info v tooltipe itemov a okno s BiS listami (`/bis`).
+Addon pre WoW Forever s Phase 1 BiS listami pre všetky classy. V tooltipe itemu ukáže, pre ktoré specy je BiS, a príkazom `/bis` otvorí okno s celými listami vrátane zdroja každého itemu.
+
+**[BiS list v Google Sheets](https://docs.google.com/spreadsheets/d/11ixCBdH7LQDqAwjfB4Efm8ceCzyLgBdxgOmwimnd7aI/edit)** je tabuľka, z ktorej addon vychádza.
 
 ## Inštalácia cez WowUp
 
